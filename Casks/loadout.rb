@@ -1,6 +1,6 @@
 cask "loadout" do
-  version "0.7.0"
-  sha256 "56d1fb0fc2ac93790e23ea3ed044fde91570f74570abb2915358f516a3327520"
+  version "0.7.1"
+  sha256 "125db808f95c0df6786196a4c9986b487326aabc5218cc4aebf79cc613fa58d9"
 
   url "https://github.com/migsilva89/loadout/releases/download/v#{version}/Loadout-#{version}.dmg"
   name "Loadout"
